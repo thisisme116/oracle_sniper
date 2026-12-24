@@ -105,7 +105,7 @@ NO_RETRY = oci.retry.NoneRetryStrategy()
 # ============================================================
 
 def fail(message):
-    log("ERROR: " + str(message))
+    print(f"ERROR: {message}", flush=True)
     sys.exit(1)
 
 
