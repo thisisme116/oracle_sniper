@@ -72,7 +72,7 @@ jobs:
         if: steps.sniper.outputs.done == 'true'
         continue-on-error: true
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           gh workflow disable "$GITHUB_WORKFLOW" \
             --repo "$GITHUB_REPOSITORY"
